@@ -5,6 +5,14 @@ v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`,
 date, with `-1`, `-2`… for later releases the same day); earlier releases used Semantic Versioning.
 
 
+## v26.12.11
+
+### Added
+
+- **ICO registration.** The Imprint and Privacy Policy say Stux Group Ltd is registered with the UK Information
+  Commissioner's Office as a data controller (registration number ZC302579, linked to its entry on ico.org.uk), and
+  the Privacy Policy explains how to complain to the ICO. Both are effective 11 December 2026
+
 ## v26.11.15-1
 
 ### Changed
