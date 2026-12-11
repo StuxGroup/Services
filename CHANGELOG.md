@@ -5,6 +5,12 @@ v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`,
 date, with `-1`, `-2`… for later releases the same day); earlier releases used Semantic Versioning.
 
 
+## v26.12.11-2
+
+### Changed
+
+- The company number (13160574) on the Imprint and in the README links to Stux Group Ltd's entry on Companies House
+
 ## v26.12.11-1
 
 ### Added
