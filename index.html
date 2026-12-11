@@ -19,7 +19,7 @@
   <meta property="og:image" content="https://services.stux.group/assets/img/icon-512.png">
   <meta name="twitter:card" content="summary">
   <!-- Discord: a custom link preview (the Open Graph tags above are its fallback). -->
-  <script id="discord:component-embed" type="application/json">{"component":{"type":17,"accent_color":13700879,"components":[{"type":9,"components":[{"type":10,"content":"# [Stux.Group Services](https://services.stux.group/)\n**Every Stux.Group brand, service, API and template, in one place.**\n30 services and sites across 8 brands, with live status where we check it."}],"accessory":{"type":11,"media":{"url":"https://services.stux.group/assets/img/icon.png"}}},{"type":14},{"type":10,"content":"### Our brands\n[Stuxedo](https://stuxedo.com) · [Stux.Dev](https://stux.dev) · [Stux.Cloud](https://stux.cloud) · [StuxAPIs](https://stuxapis.net) · [Stux.Music](https://stux.music) · [Stux.Digital](https://stux.digital) · [Stux.Design](https://stux.design) · [Stux.Games](https://stux.games)"},{"type":1,"components":[{"type":2,"style":5,"label":"Browse services","url":"https://services.stux.group/#services"},{"type":2,"style":5,"label":"Live status","url":"https://status.stux.group"},{"type":2,"style":5,"label":"Stux.Group","url":"https://stux.group"}]}]}}</script>
+  <script id="discord:component-embed" type="application/json">{"component":{"type":17,"accent_color":13700879,"components":[{"type":9,"components":[{"type":10,"content":"# [Stux.Group Services](https://services.stux.group/)\n**Every Stux.Group brand, service, API and template, in one place.**\n31 services and sites across 8 brands, with live status where we check it."}],"accessory":{"type":11,"media":{"url":"https://services.stux.group/assets/img/icon.png"}}},{"type":14},{"type":10,"content":"### Our brands\n[Stuxedo](https://stuxedo.com) · [Stux.Dev](https://stux.dev) · [Stux.Cloud](https://stux.cloud) · [StuxAPIs](https://stuxapis.net) · [Stux.Music](https://stux.music) · [Stux.Digital](https://stux.digital) · [Stux.Design](https://stux.design) · [Stux.Games](https://stux.games)"},{"type":1,"components":[{"type":2,"style":5,"label":"Browse services","url":"https://services.stux.group/#services"},{"type":2,"style":5,"label":"Live status","url":"https://status.stux.group"},{"type":2,"style":5,"label":"Stux.Group","url":"https://stux.group"}]}]}}</script>
   <!-- head:end -->
   <script>(function(){try{var t=localStorage.getItem("stuxgroup-services-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
   <link rel="stylesheet" href="/assets/css/style.css">
@@ -49,14 +49,14 @@
     <div class="container">
       <a class="eyebrow" href="https://status.stux.group" target="_blank" rel="noopener" data-status-eyebrow="stux-group:*"><span class="eyebrow-brand">Stux.Group</span><span class="eyebrow-state" hidden></span></a>
       <h1>Every Stux.Group service,<br><span class="grad">in one place</span></h1>
-      <p>The brands, services, APIs and templates that make up the Stux.Group Brand of Companies &mdash; each with its own site and repository, and live status where we check it.</p>
+      <p>The brands, services, games, APIs and templates that make up the Stux.Group Brand of Companies &mdash; each with its own site and repository, and live status where we check it.</p>
       <div class="actions">
         <a class="btn btn-primary" href="#services">Browse services</a>
         <a class="btn btn-ghost" href="https://status.stux.group" target="_blank" rel="noopener">Live status</a>
         <button type="button" class="btn btn-ghost btn-season" id="season-btn" data-overlay-preset="auto" hidden>Today's overlay</button>
       </div>
       <div class="hero-stats">
-        <div><strong class="grad">30</strong><span>services &amp; sites</span></div>
+        <div><strong class="grad">31</strong><span>services &amp; sites</span></div>
         <div><strong class="grad">8</strong><span>brands</span></div>
         <div><strong class="grad">5 min</strong><span>between status checks</span></div>
       </div>
@@ -247,7 +247,7 @@
           </div>
         </article>
 
-        <article data-state="soon" class="project-card">
+        <article class="project-card" data-monitor="stux-games:stux-games">
           <div class="project-top">
             <img class="project-icon only-dark" src="https://global.media.stux.games/icon-light.png" width="56" height="56" alt="Stux.Games icon" loading="lazy"><img class="project-icon only-light" src="https://global.media.stux.games/icon-dark.png" width="56" height="56" alt="Stux.Games icon" loading="lazy">
             <div>
@@ -255,7 +255,7 @@
               <div class="project-tagline">Made to be played.</div>
             </div>
           </div>
-          <span class="badge-status soon"><i class="badge-ico" aria-hidden="true"></i>Coming soon</span>
+          <span class="badge-status live" hidden></span>
           <p class="desc">Games, and the open-source backend tools behind them, from multiplayer titles to the server lists and server managers that keep them running.</p>
           <div class="project-links">
             <a href="https://stux.games" target="_blank" rel="noopener">Website</a>
@@ -378,6 +378,27 @@
           <p class="desc">Watch several YouTube streams side by side in one tab.</p>
           <div class="project-links">
             <a href="https://youtube.multi.st" target="_blank" rel="noopener">Website</a>
+          </div>
+        </article>
+
+      </div>
+
+      <h3 class="subhead">Games</h3>
+      <div class="project-grid compact">
+
+        <article class="project-card" data-monitor="stux-games:purrxel-flow">
+          <div class="project-top">
+            <img class="project-icon" src="/assets/img/games/purrxel-parade.png" width="44" height="44" alt="Purrxel Parade icon" loading="lazy">
+            <div>
+              <div class="owner">Stux.Games</div>
+              <h3>Purrxel Parade</h3>
+              <div class="project-tagline">Feed the cats, clear the pixel art</div>
+            </div>
+          </div>
+          <p class="desc">A cosy snake-cat puzzle game: send hungry cats round the track to eat pixel-art pictures one colour at a time. Free in your browser, on phone or desktop.</p>
+          <div class="project-links">
+            <a href="https://parade.purrxel.net" target="_blank" rel="noopener">Play</a>
+            <a href="https://status.stux.games" target="_blank" rel="noopener">Status</a>
           </div>
         </article>
 

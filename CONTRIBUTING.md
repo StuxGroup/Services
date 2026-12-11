@@ -58,7 +58,7 @@ Discord previews under the 3,000-byte limit, and that the icon set is complete.
   existing header/footer block when adding a page rather than introducing a templating system.
 - `assets/js/dev-mode.js` is the production default (`DEV_MODE = false`), committed as-is.
   `dev-server.js` intercepts that one path locally and serves a generated version instead.
-- **Icons are self-hosted** in `assets/img/services/`, resized to 128 × 128. Take them from the
+- **Icons are self-hosted** in `assets/img/services/` (games in `assets/img/games/`), resized to 128 × 128. Take them from the
   service's own `global.media.<domain>/icon.png` or its repo.
 - **Only two things load from elsewhere**, both Stux.Group's own: live status from
   `raw.githubusercontent.com/StuxGroup/Status` and SeasonalOverlaysLibrary from
