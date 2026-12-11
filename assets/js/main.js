@@ -86,6 +86,7 @@
     "stuxapis": { url: RAW + "StuxAPIs/Status/main/data/summary.json", site: "status.stuxapis.net" },
     "ream-st": { url: RAW + "Ream-st/Status/main/data/summary.json", site: "status.ream.st" },
     "stux-music": { url: RAW + "StuxMusic/Status/main/data/summary.json", site: "status.stux.music" },
+    "stux-games": { url: RAW + "StuxGames/Status/main/data/summary.json", site: "status.stux.games" },
     "stuxiedev": { url: RAW + "StuxieDev/Status/main/data/summary.json", site: "status.stuxie.dev" },
     "robostux": { url: RAW + "RoboStux/Status/main/data/summary.json", site: "status.robo.st" }
   };

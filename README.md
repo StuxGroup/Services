@@ -46,7 +46,7 @@ live status from the `data-monitor` shown (`source:slug`, default source `stux-g
 | Stux.Music | The record label for the artist Stux Sharp | [stux.music](https://stux.music) | [StuxMusic](https://github.com/StuxMusic) (org) | Coming soon |
 | Stux.Digital | From idea to online: the front door for a new website | [stux.digital](https://stux.digital) | [StuxDigital](https://github.com/StuxDigital) (org) | Coming soon |
 | Stux.Design | The design studio behind every Stux.Group brand | [stux.design](https://stux.design) | [StuxDesign](https://github.com/StuxDesign) (org) | Coming soon |
-| Stux.Games | Games and the open-source tools behind them | [stux.games](https://stux.games) | [StuxGames](https://github.com/StuxGames) (org) | Coming soon |
+| Stux.Games | Games and the open-source tools behind them | [stux.games](https://stux.games) | [StuxGames](https://github.com/StuxGames) (org) | Live: `stux-games:stux-games` |
 
 Each brand card also links the brand's own status page: [Stuxedo](https://status.stuxedo.com/),
 [Stux.Dev](https://status.stux.dev), [Stux.Cloud](https://status.stux.cloud),
@@ -65,6 +65,14 @@ Each brand card also links the brand's own status page: [Stuxedo](https://status
 | Ream.st | Free multi-view stream viewers | [ream.st](https://ream.st) | [Ream-st](https://github.com/Ream-st) (org) | Live: `ream-st:ream-st` |
 | Multi.st Twitch | Several Twitch streams at once | [twitch.multi.st](https://twitch.multi.st) | — (private) | Live: `ream-st:multi-st-twitch` |
 | Multi.st YouTube | Several YouTube streams at once | [youtube.multi.st](https://youtube.multi.st) | — (private) | Live: `ream-st:multi-st-youtube` |
+
+### Games
+
+| Service | What it is | Site | Repo | Badge |
+|---|---|---|---|---|
+| Purrxel Parade | Stux.Games' cosy snake-cat puzzle game | [parade.purrxel.net](https://parade.purrxel.net) | — (private) | Live: `stux-games:purrxel-flow` |
+
+Game icons are in `assets/img/games/`.
 
 ### Artists & Smart Links
 
@@ -121,6 +129,7 @@ monitor, or no status available, the card has no badge.
 | `stuxapis` | [status.stuxapis.net](https://status.stuxapis.net) | [StuxAPIs/Status](https://github.com/StuxAPIs/Status) |
 | `ream-st` | [status.ream.st](https://status.ream.st) | [Ream-st/Status](https://github.com/Ream-st/Status) |
 | `stux-music` | [status.stux.music](https://status.stux.music) | [StuxMusic/Status](https://github.com/StuxMusic/Status) |
+| `stux-games` | [status.stux.games](https://status.stux.games) | [StuxGames/Status](https://github.com/StuxGames/Status) |
 | `stuxiedev` | [status.stuxie.dev](https://status.stuxie.dev) | [StuxieDev/Status](https://github.com/StuxieDev/Status) |
 | `robostux` | [status.robo.st](https://status.robo.st) | [RoboStux/Status](https://github.com/RoboStux/Status) |
 
