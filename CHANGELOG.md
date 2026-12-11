@@ -5,6 +5,15 @@ v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`,
 date, with `-1`, `-2`… for later releases the same day); earlier releases used Semantic Versioning.
 
 
+## v26.12.11-3
+
+### Changed
+
+- The brand cards are in a new order: Stuxedo, Stux.Dev, Stux.Games, Stux.Music, StuxAPIs, Stux.Design, Stux.Digital,
+  Stux.Cloud (Stux.Games and Stux.Music moved up to third and fourth, StuxAPIs to fifth, Stux.Design to sixth and
+  Stux.Cloud to last). The README's brand table
+  and the Discord preview's brand list follow it
+
 ## v26.12.11-2
 
 ### Changed

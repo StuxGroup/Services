@@ -41,18 +41,18 @@ live status from the `data-monitor` shown (`source:slug`, default source `stux-g
 |---|---|---|---|---|
 | Stuxedo | Hosting and cloud services | [stuxedo.com](https://stuxedo.com) | [Stuxedo](https://github.com/Stuxedo) (org) | Coming soon |
 | Stux.Dev | Free, ad-free, no-account web tools | [stux.dev](https://stux.dev) | [StuxDev](https://github.com/StuxDev) (org) | Coming soon |
-| Stux.Cloud | The infrastructure behind Stuxedo | [stux.cloud](https://stux.cloud) | [StuxCloud](https://github.com/StuxCloud) (org) | Coming soon |
-| StuxAPIs | APIs and libraries for the Stux.Group ecosystem | [stuxapis.net](https://stuxapis.net) | [StuxAPIs](https://github.com/StuxAPIs) (org) | Coming soon |
-| Stux.Music | The record label for the artist Stux Sharp | [stux.music](https://stux.music) | [StuxMusic](https://github.com/StuxMusic) (org) | Coming soon |
-| Stux.Digital | From idea to online: the front door for a new website | [stux.digital](https://stux.digital) | [StuxDigital](https://github.com/StuxDigital) (org) | Coming soon |
-| Stux.Design | The design studio behind every Stux.Group brand | [stux.design](https://stux.design) | [StuxDesign](https://github.com/StuxDesign) (org) | Coming soon |
 | Stux.Games | Games and the open-source tools behind them | [stux.games](https://stux.games) | [StuxGames](https://github.com/StuxGames) (org) | Live: `stux-games:stux-games` |
+| Stux.Music | The record label for the artist Stux Sharp | [stux.music](https://stux.music) | [StuxMusic](https://github.com/StuxMusic) (org) | Coming soon |
+| StuxAPIs | APIs and libraries for the Stux.Group ecosystem | [stuxapis.net](https://stuxapis.net) | [StuxAPIs](https://github.com/StuxAPIs) (org) | Coming soon |
+| Stux.Design | The design studio behind every Stux.Group brand | [stux.design](https://stux.design) | [StuxDesign](https://github.com/StuxDesign) (org) | Coming soon |
+| Stux.Digital | From idea to online: the front door for a new website | [stux.digital](https://stux.digital) | [StuxDigital](https://github.com/StuxDigital) (org) | Coming soon |
+| Stux.Cloud | The infrastructure behind Stuxedo | [stux.cloud](https://stux.cloud) | [StuxCloud](https://github.com/StuxCloud) (org) | Coming soon |
 
 Each brand card also links the brand's own status page: [Stuxedo](https://status.stuxedo.com/),
-[Stux.Dev](https://status.stux.dev), [Stux.Cloud](https://status.stux.cloud),
-[StuxAPIs](https://status.stuxapis.net), [Stux.Music](https://status.stux.music),
-[Stux.Digital](https://status.stux.digital), [Stux.Design](https://status.stux.design) and
-[Stux.Games](https://status.stux.games).
+[Stux.Dev](https://status.stux.dev), [Stux.Games](https://status.stux.games),
+[Stux.Music](https://status.stux.music), [StuxAPIs](https://status.stuxapis.net),
+[Stux.Design](https://status.stux.design), [Stux.Digital](https://status.stux.digital) and
+[Stux.Cloud](https://status.stux.cloud).
 
 ### Services & tools
 
