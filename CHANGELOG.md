@@ -5,6 +5,21 @@ v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`,
 date, with `-1`, `-2`… for later releases the same day); earlier releases used Semantic Versioning.
 
 
+## v26.12.11-1
+
+### Added
+
+- **A Games group**, with **Purrxel Parade**: Stux.Games' cosy snake-cat puzzle game at
+  [parade.purrxel.net](https://parade.purrxel.net). Its card shows live status from
+  [status.stux.games](https://status.stux.games), now one of the page's status sources. Game icons live in
+  `assets/img/games/`
+
+### Changed
+
+- **Stux.Games is live**: its brand card no longer says "Coming soon", and shows live status from
+  status.stux.games instead
+- The hero counts 31 services and sites, and its intro mentions games
+
 ## v26.12.11
 
 ### Added
