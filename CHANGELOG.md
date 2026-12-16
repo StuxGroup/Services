@@ -5,6 +5,13 @@ v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`,
 date, with `-1`, `-2`… for later releases the same day); earlier releases used Semantic Versioning.
 
 
+## v26.12.16
+
+### Changed
+
+- Stux.Music is live: its brand card no longer says "Coming soon" and shows live status for stux.music from
+  [status.stux.music](https://status.stux.music) (`stux-music:stux-music`), as in the README's brand table
+
 ## v26.12.11-3
 
 ### Changed
