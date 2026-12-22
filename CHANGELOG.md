@@ -5,6 +5,12 @@ v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`,
 date, with `-1`, `-2`… for later releases the same day); earlier releases used Semantic Versioning.
 
 
+## v26.12.22
+
+### Changed
+
+- The StuxAPIs card's tagline is its new motto, "The Code That Connects." (it was "Powering the Stux.Group Ecosystem")
+
 ## v26.12.16
 
 ### Changed
