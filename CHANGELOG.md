@@ -5,6 +5,12 @@ v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`,
 date, with `-1`, `-2`… for later releases the same day); earlier releases used Semantic Versioning.
 
 
+## v26.12.25
+
+### Added
+
+- CONTRIBUTING: how to check the site in Safari's engine (WebKit) on Windows, with GNOME Web in Ubuntu (WSL)
+
 ## v26.12.22
 
 ### Changed

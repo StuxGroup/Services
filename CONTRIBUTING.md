@@ -37,6 +37,21 @@ matching the newest `CHANGELOG.md` heading, that the changelogs page parses Date
 and orders its sections, that every page's generated `<head>` block is up to date with valid
 Discord previews under the 3,000-byte limit, and that the icon set is complete.
 
+### Safari's engine (WebKit) on Windows
+
+Safari draws pages with WebKit, which Chrome and Edge don't use, so check layout changes in it too.
+This machine's Ubuntu (WSL2) has GNOME Web, a Safari-like browser on the same engine, and Node. In
+Ubuntu (`wsl -d Ubuntu`), from the repository under `/mnt/a/...`:
+
+```
+./dev-server.sh 8812 &
+epiphany http://127.0.0.1:8812/
+```
+
+The window opens on the Windows desktop. Use a different port from the Windows dev server so both
+can run at once, and stop the server with `kill %1` when done. It draws in software, so it's slower
+than a real browser, and it doesn't replace checking on a real iPhone or Mac.
+
 ## Project conventions
 
 - **Plain HTML/CSS/JS, no framework, no build step to deploy.** Every page is a real `.html` file: no
